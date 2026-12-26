@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lobsterstrip.github.io/dbd-bloodpoint-tracker-2/sitemap.xml
